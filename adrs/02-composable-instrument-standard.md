@@ -1,6 +1,5 @@
 # 02. Composable instrument standard for orderbook markets
 
-- Status: Proposed
 - Date: 2026-07-17
 - Issue: none — protocol direction shaped directly before implementation
 
@@ -349,7 +348,7 @@ especially its separation of execution authority from pooled custody,
 donation-resistant share pricing, reconcile-or-floor accounting, and
 permissionless NAV-attestation research. The generic on-chain design belongs in
 Nth Market because managed strategy claims are instruments traded and settled by
-this protocol, rather than a separate venue-layer product. Those proposed Fund
+this protocol, rather than a separate venue-layer product. Those Fund
 ADRs are research sources, not dependencies or automatically adopted
 specifications; each invariant must be re-derived and tested against Sui and
 this standard.
